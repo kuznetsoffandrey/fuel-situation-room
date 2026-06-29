@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>🛢️ Топливная Обстановка России</title>
+    <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css"/>
+    <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.0/dist/chart.umd.min.js"></script>
+    <link rel="stylesheet" href="/static/style.css"/>
+</head>
+<body>
+    <header id="app-header">
+        <div class="header-top">
+            <h1>🛢️ Топливная Обстановка России</h1>
+            <span class="header-date" id="headerDate"></span>
+        </div>
+        <div id="kpiBar" class="kpi-bar"></div>
+        <nav class="tabs" id="tabNav"></nav>
+    </header>
+    <main id="mainContent"></main>
+    <footer>
+        Данные: Reuters, Energy Intelligence, Carnegie, IEA, Meduza, gdebenz.ru &middot;
+        Модель: Monte Carlo (1000 симуляций) &middot; Открытый исходный код
+    </footer>
+    <script src="/static/app.js"></script>
+</body>
+</html>
